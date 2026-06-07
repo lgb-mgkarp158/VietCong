@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Portfolio Khoa học máy tính - Lê Viết Công</title>
+  <meta name="description" content="Digital Portfolio học phần Nhập môn Công nghệ số &amp; AI - Lê Viết Công, MSV 25021657, Khoa học máy tính, Trường Đại học Công nghệ – ĐHQGHN">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==================== STICKY NAVBAR ==================== -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <div class="brand-logo">LVC</div>
+      <h3>Viết Công · Portfolio</h3>
+    </div>
+    <nav class="nav-menu">
+      <a href="#intro"      class="nav-item active" id="nav-intro">🏠 Trang chủ</a>
+      <a href="#practices"  class="nav-item" id="nav-practices">📁 Các bài thực hành</a>
+      <a href="#reflection" class="nav-item" id="nav-reflection">📈 Học tập &amp; Phản tư</a>
+      <a href="#skills"     class="nav-item" id="nav-skills">💡 Bài học &amp; Kỹ năng</a>
+      <a href="#conclusion" class="nav-item" id="nav-conclusion">✨ Tổng kết</a>
+    </nav>
+  </header>
+
+  <!-- ==================== LAYOUT CONTAINER ==================== -->
+  <div class="layout-container">
+
+    <!-- ==================== LEFT COLUMN: PROFILE CARD ==================== -->
+    <aside class="profile-column">
+      <div class="profile-sticky-card">
+        <div class="avatar-container">
+          <img class="profile-avatar" src="assets/avatar.jpg" alt="Lê Viết Công Avatar">
+          <div class="avatar-glow"></div>
+        </div>
+        <h2>Lê Viết Công</h2>
+        <p class="student-id">MSV: 25021657 · Lớp VNU1001</p>
+        <div class="badge-container">
+          <span class="profile-badge major-badge">Khoa học máy tính</span>
+          <span class="profile-badge institution-badge">Trường Đại học Công nghệ (UET)</span>
+        </div>
+        
+        <div class="profile-card-footer">
+          <div class="profile-card-status">
+            <span class="status-indicator"></span>
+            <span class="status-text">UET-VNU · E252012</span>
+          </div>
+          <div style="margin-top: 4px; font-weight: 500;">Học kỳ II · 2026</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ==================== RIGHT COLUMN: MAIN SECTIONS ==================== -->
+    <main class="content-column">
+
+      <!-- ==================== TAB 1: INTRO ==================== -->
+      <section class="section active" id="intro">
+        <div class="hero-card">
+          <div class="grid-lines"></div>
+          <div class="eyebrow-badge">
+            <span class="pulse-dot"></span>
+            <span>Digital Portfolio · Nhập môn Công nghệ số &amp; AI · UET-VNU</span>
+          </div>
+          <h1>Kiến Trúc Phần Mềm &amp; Sự Chuyển Dịch Lập Trình Hệ Thống</h1>
+          
+          <div class="lead-bio">
+            <p>Chào mừng mọi người đã ghé thăm không gian học tập số của em - Lê Viết Công, sinh viên ngành Khoa học máy tính tại Trường Đại học Công nghệ (UET), Đại học Quốc gia Hà Nội!</p>
+            <p>Khoa học máy tính không đơn thuần là việc gõ những dòng mã lệnh khô khan trên bàn phím, mà là nghệ thuật kiến tạo giải pháp tối ưu cho những bài toán thực tiễn của cuộc sống. Trong thời đại số hóa, từ những hệ thống nhận diện âm thanh phức tạp như thuật toán tìm kiếm bài hát của Shazam (Audio Fingerprinting) cho đến việc thiết kế cấu trúc 4 trụ cột Lập trình Hướng đối tượng (OOP) trong các ứng dụng thanh toán lớn, tư duy lập trình logic và làm chủ công cụ số luôn là kim chỉ nam cho mọi bước phát triển.</p>
+            <p>Digital Portfolio này chính là bản ghi chi tiết hành trình em tiếp cận, rèn luyện và phát triển các kỹ năng công nghệ số trong học phần VNU1001. Từ việc tổ chức tệp tin hệ thống logic, đánh giá các tài liệu học thuật thực chứng, cho đến phân tích ứng dụng AI có trách nhiệm trong y sinh học và môi trường, đây là những viên gạch đầu tiên giúp em chuẩn bị hành trang trở thành một Kỹ sư phần mềm tương lai, sẵn sàng thích ứng với làn sóng công nghệ số toàn cầu.</p>
+          </div>
+
+          <div class="intro-grid">
+            <div class="intro-box">
+              <span class="box-icon">💾</span>
+              <h4>Kiến trúc OOP</h4>
+              <p>Làm chủ 4 tính chất lập trình hướng đối tượng trong Java ứng dụng vào các module phần mềm thực tế như cổng thanh toán điện tử.</p>
+            </div>
+            <div class="intro-box">
+              <span class="box-icon">🎵</span>
+              <h4>Audio Hashing</h4>
+              <p>Nghiên cứu nguyên lý Spectrogram và thuật toán so khớp tần số âm thanh (Audio Fingerprinting) chắt lọc từ các bài báo khoa học hàng đầu.</p>
+            </div>
+            <div class="intro-box">
+              <span class="box-icon">🧠</span>
+              <h4>AI &amp; Đạo đức Học thuật</h4>
+              <p>Tối ưu hóa câu lệnh prompt AI, phân tích ranh giới liêm chính số và cam kết sử dụng AI có trách nhiệm trong lập trình.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hồ sơ cá nhân & định hướng -->
+        <div class="about-me-container">
+          <div class="about-me-header">
+            <div class="header-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            </div>
+            <h3>Hồ sơ học tập &amp; Định hướng phát triển</h3>
+            <div class="active-line"></div>
+          </div>
+          
+          <div class="learning-objective-box">
+            <h5>🎯 Mục tiêu học tập môn Nhập môn Công nghệ số &amp; AI</h5>
+            <p>Mục tiêu học tập môn Nhập môn công nghệ số là trang bị cho em những kiến thức và kỹ năng số cơ bản, giúp em sử dụng hiệu quả các công cụ công nghệ, khai thác thông tin một cách khoa học, ứng dụng AI vào học tập có trách nhiệm và sẵn sàng thích nghi với môi trường học tập, làm việc trong thời đại số. Hơn thế nữa, với tư cách là một sinh viên ngành Khoa học máy tính, em mong muốn vận dụng các kỹ năng số và công cụ AI để tìm kiếm tài liệu chuyên ngành, quản lý thông tin học tập, hỗ trợ nghiên cứu khoa học, nâng cao hiệu quả lập trình và phát triển các hệ thống phần mềm có tính ứng dụng cao cho xã hội.</p>
+          </div>
+
+          <div class="about-me-grid">
+            <div class="about-me-card">
+              <div class="about-icon">🎮</div>
+              <span class="card-tag tag-coral">Sở thích</span>
+              <h4>Lập trình Game &amp; Xử lý Tín hiệu</h4>
+              <p>Em thích tìm hiểu về lập trình đồ họa 3D, tối ưu hóa thuật toán xử lý dữ liệu và thiết kế kiến trúc các hệ thống phần mềm.</p>
+            </div>
+            <div class="about-me-card">
+              <div class="about-icon">🛠️</div>
+              <span class="card-tag tag-sage">Kỹ năng số</span>
+              <h4>Asana, Canva &amp; Git Code</h4>
+              <p>Tổ chức quản lý tác vụ chuyên nghiệp, thiết kế giao diện Style Guide đồng bộ và sử dụng Git quản lý phiên bản mã nguồn.</p>
+            </div>
+            <div class="about-me-card">
+              <div class="about-icon">🚀</div>
+              <span class="card-tag tag-emerald">Định hướng tương lai</span>
+              <h4>Kỹ sư Phần mềm Fullstack</h4>
+              <p>Em định hướng phát triển trở thành một Kỹ sư phần mềm chuyên nghiệp, có khả năng xây dựng các hệ thống backend chịu tải lớn và ứng dụng mô hình AI.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 2: PRACTICES ==================== -->
+      <section class="section" id="practices">
+        
+        <!-- BÀI 1 -->
+        <article class="task-card">
+          <div class="task-head">
+            <span>01</span>
+            <div>
+              <h2>Thực hành Bài 1: Quản lý Tệp tin &amp; Thư mục</h2>
+              <p>Xây dựng hệ thống lưu trữ tài nguyên mã nguồn khoa học — kỹ năng số cơ bản để tổ chức thông tin lập trình ngăn nắp.</p>
+            </div>
+          </div>
+          <div class="section-subtitle">
+            <span class="subtitle-icon">📝</span>
+            <h4>Quy trình 12 bước thực hành hệ thống</h4>
+          </div>
+          <div class="process-flow">
+            <div class="step-card">
+              <div class="step-num">01</div>
+              <p><strong>Mở File Explorer:</strong> Nhấn tổ hợp phím <code>Windows + E</code> hoặc nhấp vào biểu tượng thư mục màu vàng trên thanh tác vụ.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">02</div>
+              <p><strong>Truy cập ổ đĩa:</strong> Ở cột bên trái, chọn This PC, vào một ổ đĩa không phải hệ thống (ví dụ: ổ D: hoặc E:). Nếu chỉ có ổ C:, hãy vào thư mục Documents.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">03</div>
+              <p><strong>Tạo thư mục mới:</strong> Nhấp chuột phải vào một khoảng trống -> chọn <code>New &gt; Folder</code>. Đặt tên thư mục là <code>ThucHanh_LeVietCong</code>. Nhấn Enter.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">04</div>
+              <p><strong>Vào thư mục vừa tạo:</strong> Nhấp đúp vào thư mục <code>ThucHanh_LeVietCong</code>.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">05</div>
+              <p><strong>Tạo tệp văn bản:</strong> Nhấp chuột phải vào khoảng trống -> <code>New &gt; Text Document</code>. Đặt tên mặc định là <code>GhiChu.txt</code>. Nhấn Enter.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">06</div>
+              <p><strong>Đổi tên tệp tin:</strong> Nhấp chuột phải vào tệp <code>GhiChu.txt</code> -> chọn <code>Rename</code>. Đổi tên thành <code>GhiChuQuanTrong.txt</code>. Nhấn Enter.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">07</div>
+              <p><strong>Tạo thư mục con:</strong> Trong thư mục <code>ThucHanh_LeVietCong</code>, nhấp chuột phải -> <code>New &gt; Folder</code>. Đặt tên là <code>TaiLieu</code>.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">08</div>
+              <p><strong>Sao chép tệp tin:</strong> Nhấp chuột phải vào tệp <code>GhiChuQuanTrong.txt</code> -> chọn <code>Copy</code> (Ctrl + C). Nhập vào thư mục <code>TaiLieu</code>, chuột phải chọn <code>Paste</code> (Ctrl + V).</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">09</div>
+              <p><strong>Di chuyển tệp tin:</strong> Quay lại thư mục gốc, tạo tệp <code>DiChuyen.txt</code>. Chuột phải vào tệp -> chọn <code>Cut</code> (Ctrl + X). Vào thư mục <code>TaiLieu</code>, chọn <code>Paste</code> (Ctrl + V).</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">10</div>
+              <p><strong>Xóa tệp tin:</strong> Trong thư mục <code>TaiLieu</code>, nhấp chuột phải vào tệp <code>GhiChuQuanTrong.txt</code> -> chọn <code>Delete</code>. Tệp được chuyển vào Recycle Bin.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">11</div>
+              <p><strong>Xóa vĩnh viễn:</strong> Chọn tệp <code>DiChuyen.txt</code>, nhấn giữ phím <code>Shift</code> và nhấn phím <code>Delete</code>. Xác nhận cảnh báo để xóa vĩnh viễn.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">12</div>
+              <p><strong>Khôi phục từ Thùng rác:</strong> Mở Recycle Bin trên màn hình nền. Tìm tệp <code>GhiChuQuanTrong.txt</code>, nhấp chuột phải và chọn <code>Restore</code> để khôi phục lại thư mục gốc.</p>
+            </div>
+          </div>
+
+          <div class="section-subtitle">
+            <span class="subtitle-icon">📂</span>
+            <h4>Cấu trúc thư mục sau khi thực hiện</h4>
+          </div>
+          <div class="terminal-box">
+            <div class="term-header">
+              <div class="term-dot red"></div>
+              <div class="term-dot yellow"></div>
+              <div class="term-dot green"></div>
+            </div>
+            <pre class="folder-tree">D:\
+└── ThucHanh_LeVietCong/
+    ├── GhiChuQuanTrong.txt (Tệp gốc sau khi khôi phục)
+    └── TaiLieu/
+        └── GhiChuQuanTrong.txt (Tệp sao chép)</pre>
+          </div>
+
+          <div class="section-subtitle">
+            <span class="subtitle-icon">💡</span>
+            <h4>Bài học kinh nghiệm rút ra</h4>
+            <p style="margin-left: 10px; font-size: 0.85rem; color: var(--text-secondary);">Thực hành quản lý tệp tin có hệ thống giúp em rèn luyện tính ngăn nắp trong tổ chức các project mã nguồn; thành thạo phím tắt nâng cao để tối ưu tốc độ làm việc; và hiểu rõ cách bảo vệ dữ liệu, khôi phục thông tin khi có sự cố xóa nhầm.</p>
+          </div>
+
+          <a class="action-btn" href="docs/w1.docx" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Tải Báo cáo Bài 1 (.docx)
+          </a>
+        </article>
+
+        <!-- BÀI 2 -->
+        <article class="task-card">
+          <div class="task-head">
+            <span>02</span>
+            <div>
+              <h2>Thực hành Bài 2: Đánh giá Nguồn Thông tin Học thuật</h2>
+              <p>Tìm kiếm nâng cao và kiểm chứng tài liệu nghiên cứu về đề tài: Cơ chế Audio Fingerprinting trong nhận diện bài hát qua một đoạn âm thanh ngắn.</p>
+            </div>
+          </div>
+          
+          <div class="research-intro">
+            <h4>Tổng quan đề tài &amp; Truy vấn tìm kiếm nâng cao</h4>
+            <p>Tôi lựa chọn chủ đề <strong>"Nhận diện bài hát qua một đoạn âm thanh ngắn"</strong> (thuật ngữ chuyên ngành là Audio Fingerprinting thuộc lĩnh vực Truy xuất Thông tin Âm nhạc - Music Information Retrieval). Sự ra đời của các ứng dụng như Shazam đã giải quyết bài toán tìm kiếm tên bài hát từ micro điện thoại. Báo cáo này đi sâu vào việc thu thập, phân tích và đánh giá các nguồn tài liệu học thuật uy tín giải thích các thuật toán lõi (như mã băm spectrogram, hash peaks). Tôi đã sử dụng các cú pháp tìm kiếm học thuật nâng cao:</p>
+            <div class="query-block">
+              <strong>Cú pháp truy vấn tìm kiếm nâng cao:</strong><br>
+              <code>"Audio Fingerprinting algorithm" AND "Music Information Retrieval" AND "Shazam algorithm" AND "Avery Wang"</code>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <caption><span class="caption-badge">Bảng tổng hợp</span> Đánh giá độ tin cậy của 7 nguồn tài liệu khoa học và thực tiễn về Audio Fingerprinting</caption>
+              <thead>
+                <tr>
+                  <th>Nguồn tài liệu / Tác giả</th>
+                  <th>Loại tài liệu</th>
+                  <th>Nơi xuất bản / Tạp chí</th>
+                  <th>Phương pháp nghiên cứu</th>
+                  <th>Cập nhật / Trích dẫn</th>
+                  <th>Độ tin cậy</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Avery Wang (2003)</strong></td>
+                  <td>Bài báo khoa học (ISMIR)</td>
+                  <td>Hội nghị ISMIR 2003</td>
+                  <td>Đề xuất thuật toán tạo mã băm từ biểu đồ phổ âm thanh (Spectrogram)</td>
+                  <td>Cũ (>3000 trích dẫn)</td>
+                  <td><span class="rating-badge rating-vhigh">Rất cao (Cha đẻ Shazam)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>P. Cano et al. (2005)</strong></td>
+                  <td>Tạp chí khoa học</td>
+                  <td>Journal of VLSI Signal Processing</td>
+                  <td>So sánh các hệ thống fingerprinting dựa trên độ mạnh yếu trước nhiễu âm</td>
+                  <td>Cũ (>1500 trích dẫn)</td>
+                  <td><span class="rating-badge rating-high">Cao (Tổng hợp hệ thống)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>J. Haitsma &amp; T. Kalker (2002)</strong></td>
+                  <td>Bài báo khoa học (ISMIR)</td>
+                  <td>Hội nghị ISMIR 2002</td>
+                  <td>Hệ thống dựa trên thay đổi năng lượng của các dải tần số lân cận</td>
+                  <td>Cũ (>2000 trích dẫn)</td>
+                  <td><span class="rating-badge rating-high">Cao (Giải pháp Philips)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Meinard Müller (2015)</strong></td>
+                  <td>Sách chuyên khảo</td>
+                  <td>Springer Publisher</td>
+                  <td>Trình bày nền tảng toán học và xử lý tín hiệu số đằng sau MIR</td>
+                  <td>Cập nhật 2021</td>
+                  <td><span class="rating-badge rating-vhigh">Rất cao (Lý thuyết chuẩn)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>S. Chang et al. (2021)</strong></td>
+                  <td>Bài báo khoa học (ICASSP)</td>
+                  <td>IEEE ICASSP 2021</td>
+                  <td>Dùng mạng NAF (Neural Audio Fingerprint) để tìm kiếm âm thanh có độ nhiễu cao</td>
+                  <td>Mới (Cập nhật cao)</td>
+                  <td><span class="rating-badge rating-high">Cao (Mô hình học sâu)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Cameron MacLeod (2018)</strong></td>
+                  <td>Blog kỹ thuật</td>
+                  <td>Nguồn mở Internet</td>
+                  <td>Giải thích lại bài báo của Avery Wang một cách dễ hiểu, có code minh họa</td>
+                  <td>Trung bình (2018)</td>
+                  <td><span class="rating-badge rating-med">Trung bình (Dễ hiểu)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Will Drevo (2013-nay)</strong></td>
+                  <td>GitHub Repo (Dejavu)</td>
+                  <td>Nguồn mở Internet</td>
+                  <td>Mã nguồn mở xây dựng hệ sinh thái nhận diện bài hát bằng Python</td>
+                  <td>Cập nhật liên tục (>5k Stars)</td>
+                  <td><span class="rating-badge rating-med">Trung bình (Thực hành tốt)</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="section-subtitle">
+            <span class="subtitle-icon">💡</span>
+            <h4>Bài học kinh nghiệm rút ra</h4>
+            <p style="margin-left: 10px; font-size: 0.85rem; color: var(--text-secondary);">Qua bài thực hành, em nhận thấy các tạp chí và hội nghị khoa học hàng đầu (như ISMIR, IEEE) có độ tin cậy học thuật cao nhất nhờ quy trình phản biện khắt khe. Trong khi đó, các nguồn mở trên internet (như GitHub hay Blog) lại có tính thực tiễn và cập nhật công nghệ nhanh chóng hơn. Việc kết hợp cả hai nhóm tài liệu là chìa khóa để nghiên cứu thành công một chủ đề kỹ thuật phức tạp.</p>
+          </div>
+
+          <a class="action-btn" href="docs/w2.docx" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Tải Báo cáo Bài 2 (.docx)
+          </a>
+        </article>
+
+        <!-- BÀI 3 -->
+        <article class="task-card">
+          <div class="task-head">
+            <span>03</span>
+            <div>
+              <h2>Thực hành Bài 3: Kỹ nghệ viết Prompt AI (Prompt Engineering)</h2>
+              <p>Thực nghiệm tối ưu hóa phản hồi của AI phục vụ các tác vụ học tập phức tạp về Điện toán lượng tử, Tóm tắt và ôn thi.</p>
+            </div>
+          </div>
+          <p class="lead-text">Kỹ năng viết câu lệnh đóng vai trò quan trọng khi khai thác tri thức từ AI. Em đã thực nghiệm tối ưu hóa prompt qua 3 tác vụ học tập cốt lõi (Xem chi tiết bảng đối sánh hiệu năng prompt tại tab <b>Bài học &amp; Kỹ năng</b>):</p>
+
+          <div class="principles-container">
+            <div class="principle-item">
+              <h5>1. Tác vụ 1: Giải thích khái niệm (Điện toán lượng tử)</h5>
+              <p>Tối ưu prompt thô thành prompt nâng cao: yêu cầu đóng vai giáo viên Vật lý cấp 3 hài hước giải thích khái niệm cho học sinh lớp 8, sử dụng ẩn dụ lật đồng xu trực quan để đơn giản hóa thuật ngữ hàn lâm.</p>
+            </div>
+            <div class="principle-item">
+              <h5>2. Tác vụ 2: Tóm tắt bài đọc học thuật dài</h5>
+              <p>Áp dụng định dạng đầu ra (format constraint) khắt khe: yêu cầu AI đóng vai trợ lý nghiên cứu xuất sắc, tóm tắt bài viết trong 3 phần: Thông điệp cốt lõi (1 câu duy nhất), 3 Luận điểm lớn nhất và Điểm hạn chế.</p>
+            </div>
+            <div class="principle-item">
+              <h5>3. Tác vụ 3: Tạo câu hỏi ôn tập (Môn Lịch sử)</h5>
+              <p>Sử dụng kỹ thuật <strong>Chain-of-thought</strong> (Tư duy từng bước): yêu cầu AI phân tích sai lầm học sinh hay mắc phải trước khi tạo 3 câu hỏi trắc nghiệm vận dụng cao về CTTG thứ 2, kèm đáp án giải thích chi tiết.</p>
+            </div>
+            <div class="principle-item">
+              <h5>4. Nguyên tắc cốt lõi rút ra</h5>
+              <p>5 nguyên tắc vàng khi viết prompt: Gán vai trò (Role-playing), Cung cấp bối cảnh (Context), Sử dụng tư duy từng bước (Chain-of-thought), Kiểm soát định dạng đầu ra (Format constraint) và Tinh chỉnh liên tục (Iterative Refinement).</p>
+            </div>
+          </div>
+
+          <a class="action-btn" href="docs/w3.docx" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Tải Báo cáo Bài 3 (.docx)
+          </a>
+        </article>
+
+        <!-- BÀI 4 -->
+        <article class="task-card">
+          <div class="task-head">
+            <span>04</span>
+            <div>
+              <h2>Thực hành Bài 4: Hợp tác số &amp; Quản lý Dự án</h2>
+              <p>Vận hành dự án nhóm trực tuyến: Video Marketing "Chiến dịch Quảng bá Sản phẩm Công nghệ" với vai trò Thiết kế đồ họa.</p>
+            </div>
+          </div>
+          
+          <p class="lead-text">Em tham gia vào dự án nhóm với vai trò phụ trách <strong>Thiết kế / Creative (Graphic Designer)</strong>. Nhóm em đã thiết lập bộ công cụ cộng tác trực tuyến để tối ưu hóa hiệu suất làm việc và phân chia các đầu việc chi tiết:</p>
+
+          <div class="tools-usage-grid">
+            <div class="tool-card trello">
+              <h5>🎨 Canva Pro &amp; Brand Kit</h5>
+              <p>Tạo Style Guide (tài liệu hướng dẫn thẩm mỹ) gồm bảng màu (hex code), font chữ và logo nhóm, đảm bảo tính nhất quán trên toàn bộ sản phẩm thiết kế của dự án.</p>
+            </div>
+            <div class="tool-card gdocs">
+              <h5>📋 Asana &amp; Bảng Tác vụ</h5>
+              <p>Tiếp nhận các đầu việc thiết kế từ Nhóm trưởng. Sử dụng tính năng Tags để phân chia các trạng thái thiết kế rõ ràng (Đang thiết kế, Chờ duyệt, Đã xuất bản).</p>
+            </div>
+            <div class="tool-card gdrive">
+              <h5>📂 Google Drive &amp; Tổ chức</h5>
+              <p>Lưu trữ toàn bộ file thiết kế (.PNG, .MP4) vào đúng thư mục cấp 2 (2_ThietKe_Creative), phân loại theo danh mục con (Thumbnail, Banner, MotionGraphic) với quy tắc đặt tên [Ngày]_[LoạiThiếtKế]_[Tên].</p>
+            </div>
+            <div class="tool-card discord">
+              <h5>💬 Teams &amp; Phản hồi Thiết kế</h5>
+              <p>Kênh liên lạc chính. Yêu cầu các thành viên gửi phản hồi vào đúng kênh #design-feedback và tag tên tôi kèm số phiên bản (v1, v2) để dễ dàng cập nhật chỉnh sửa không bị trôi tin nhắn.</p>
+            </div>
+          </div>
+
+          <div class="section-subtitle">
+            <span class="subtitle-icon">💡</span>
+            <h4>Phân tích thách thức và Giải pháp cá nhân</h4>
+            <p style="margin-left: 10px; font-size: 0.85rem; color: var(--text-secondary);">
+              <strong>Thách thức dung lượng file lớn:</strong> Các file thiết kế 4K quá nặng (>500MB) gây chậm tải và dựng video. ➔ <i>Giải pháp:</i> Xuất song song bản Preview (72 DPI) để duyệt nhanh và bản Final (300 DPI) để dựng video chính thức, giúp đẩy nhanh tiến độ kiểm duyệt gấp 3 lần.<br>
+              <strong>Thao tác thiết kế không nhất quán:</strong> Màu sắc, font chữ lệch nhau khi nhiều người cùng làm. ➔ <i>Giải pháp:</i> Xây dựng Style Guide chuẩn chia sẻ lên Drive chung để toàn bộ thành viên cùng tuân thủ nghiêm ngặt.
+            </p>
+          </div>
+
+          <a class="action-btn" href="docs/w4.docx" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Tải Báo cáo Bài 4 (.docx)
+          </a>
+        </article>
+
+        <!-- BÀI 5 -->
+        <article class="task-card">
+          <div class="task-head">
+            <span>05</span>
+            <div>
+              <h2>Thực hành Bài 5: AI Tạo sinh trong Sáng tạo Nội dung</h2>
+              <p>Quy trình phối hợp AI sáng tạo nội dung bài viết Blog Công nghệ: "OOP trong Java không hề khô khan: Giải mã 4 trụ cột qua các hệ thống thực tế".</p>
+            </div>
+          </div>
+          
+          <p class="lead-text">Em đã ứng dụng chuỗi quy trình phối hợp 3 công cụ AI tạo sinh (Google Gemini, DALL-E và Canva AI) để thiết kế bài viết blog công nghệ hướng dẫn lập trình OOP Java chi tiết:</p>
+
+          <div class="process-flow">
+            <div class="step-card">
+              <div class="step-num">01</div>
+              <div>
+                <p><strong>Lên dàn bài bằng Google Gemini:</strong></p>
+                <p style="font-size: 0.76rem; color: var(--text-secondary); margin-top: 4px;">Gemini gợi ý dàn ý OOP Java với các ví dụ thực tế. Cá nhân em nhận thấy ví dụ Đa hình của AI mang tính sách vở (động vật kêu), nên đã tự viết lại 100% phần Đa hình dựa trên hệ thống thanh toán thực tế của dự án đấu giá JBay (PaymentMethod, MomoPayment, BankTransferPayment).</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <div class="step-num">02</div>
+              <div>
+                <p><strong>Vẽ ảnh minh họa bằng DALL-E:</strong></p>
+                <p style="font-size: 0.76rem; color: var(--text-secondary); margin-top: 4px;">Dùng prompt tiếng Anh tạo hình ảnh 3D isometric mô phỏng 4 trụ cột OOP (Encapsulation - két sắt bảo vệ, Inheritance - phân nhánh cây, Polymorphism - bánh răng chuyển dạng, Abstraction - bảng điều khiển). Em tự phát hiện và xử lý các ký tự văn bản lỗi do AI vẽ sai dưới chân các cột.</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <div class="step-num">03</div>
+              <div>
+                <p><strong>Thiết kế ảnh bìa bằng Canva AI:</strong></p>
+                <p style="font-size: 0.76rem; color: var(--text-secondary); margin-top: 4px;">Canva Magic Design hỗ trợ thiết kế ảnh bìa ton-sur-ton. Em trực tiếp mở trình biên tập để xóa các đoạn text thừa thãi do AI sinh ra, thay đổi font chữ Telegraf hỗ trợ tiếng Việt và căn chỉnh lại cụm tiêu đề chính phụ cân đối.</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <div class="step-num">04</div>
+              <div>
+                <p><strong>Tư duy sáng tạo của Con người:</strong></p>
+                <p style="font-size: 0.76rem; color: var(--text-secondary); margin-top: 4px;">AI đóng vai trò xuất sắc như một trợ lý phác thảo ý tưởng thô (<50%). Con người đóng vai trò đạo diễn/biên tập viên kiểm duyệt (>50%) để thổi hồn cảm xúc và đảm bảo tính chính xác kỹ thuật, tính thực chiến cho sản phẩm cuối cùng.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Java Code Display Block representing his Bài 5 actual work -->
+          <div class="section-subtitle">
+            <span class="subtitle-icon">💻</span>
+            <h4>Minh họa phần Code Java Đa hình tự viết (Dự án JBay Checkout)</h4>
+          </div>
+          <div class="terminal-box">
+            <div class="term-header">
+              <div class="term-dot red"></div>
+              <div class="term-dot yellow"></div>
+              <div class="term-dot green"></div>
+            </div>
+            <pre class="folder-tree" style="color: #cbd5e1; white-space: pre-wrap; font-size: 0.78rem; line-height: 1.5;"><span style="color: #64748b;">// Interface đại diện cho phương thức thanh toán</span>
+<span style="color: #f43f5e;">interface</span> <span style="color: #00e5ff;">PaymentMethod</span> {
+    <span style="color: #f43f5e;">void</span> <span style="color: #38bdf8;">processPayment</span>(<span style="color: #f43f5e;">double</span> amount);
+}
+
+<span style="color: #64748b;">// Cổng thanh toán Momo</span>
+<span style="color: #f43f5e;">class</span> <span style="color: #00e5ff;">MomoPayment</span> <span style="color: #f43f5e;">implements</span> <span style="color: #00e5ff;">PaymentMethod</span> {
+    <span style="color: #f43f5e;">private</span> String phoneNumber;
+    <span style="color: #f43f5e;">public</span> <span style="color: #38bdf8;">MomoPayment</span>(String phone) { <span style="color: #f43f5e;">this</span>.phoneNumber = phone; }
+    <span style="color: #f43f5e;">public void</span> <span style="color: #38bdf8;">processPayment</span>(<span style="color: #f43f5e;">double</span> amount) {
+        System.out.println(<span style="color: #a7f3d0;">"Thanh toán " + amount + "đ thành công qua Ví Momo (" + phoneNumber + ")"</span>);
+    }
+}
+
+<span style="color: #64748b;">// Cổng chuyển khoản ngân hàng VPBank</span>
+<span style="color: #f43f5e;">class</span> <span style="color: #00e5ff;">BankTransferPayment</span> <span style="color: #f43f5e;">implements</span> <span style="color: #00e5ff;">PaymentMethod</span> {
+    <span style="color: #f43f5e;">private</span> String accountNumber;
+    <span style="color: #f43f5e;">public</span> <span style="color: #38bdf8;">BankTransferPayment</span>(String acc) { <span style="color: #f43f5e;">this</span>.accountNumber = acc; }
+    <span style="color: #f43f5e;">public void</span> <span style="color: #38bdf8;">processPayment</span>(<span style="color: #f43f5e;">double</span> amount) {
+        System.out.println(<span style="color: #a7f3d0;">"Thanh toán " + amount + "đ thành công qua VPBank (" + accountNumber + ")"</span>);
+    }
+}
+
+<span style="color: #64748b;">// Hệ thống thanh toán cốt lõi (Đa hình)</span>
+<span style="color: #f43f5e;">class</span> <span style="color: #00e5ff;">CheckoutSystem</span> {
+    <span style="color: #f43f5e;">public void</span> <span style="color: #38bdf8;">executeCheckout</span>(PaymentMethod method, <span style="color: #f43f5e;">double</span> amount) {
+        <span style="color: #64748b;">// Gọi hàm đa hình processPayment</span>
+        method.processPayment(amount);
+    }
+}</pre>
+          </div>
+
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a class="action-btn" href="docs/w5.pdf" download>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              Tải Báo cáo Bài 5 (.pdf)
+            </a>
+            <a class="action-btn" href="docs/w5_1.pdf" download style="border-color: var(--accent); color: #e87edb;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              Tải Bản Blog Hoàn Chỉnh (.pdf)
+            </a>
+          </div>
+        </article>
+
+        <!-- BÀI 6 -->
+        <article class="task-card">
+          <div class="task-head">
+            <span>06</span>
+            <div>
+              <h2>Thực hành Bài 6: Đạo đức Học thuật &amp; Liêm chính số</h2>
+              <p>Nghiên cứu quy chế sử dụng AI học đường và thực hành viết nghị luận văn phong khoa học có trích dẫn nguồn minh bạch.</p>
+            </div>
+          </div>
+
+          <div class="plagiarism-types">
+            <div class="plagiarism-card danger">
+              <h5>🔴 Khái niệm gian lận học thuật bằng AI</h5>
+              <p>Là việc người học lạm dụng công cụ công nghệ để tự động tạo ra toàn bộ nội dung bài tập lớn, bài viết rồi nộp trực tiếp dưới tên cá nhân mà không qua quá trình tư duy, chọn lọc hay ghi nguồn.</p>
+            </div>
+            <div class="plagiarism-card warning">
+              <h5>🟡 Quy chế sử dụng AI trong học đường</h5>
+              <p>AI được xem là công cụ hỗ trợ hữu ích để tìm kiếm ý tưởng, gợi ý dàn bài. Sinh viên phải luôn kiểm chứng thông tin, tự biên soạn lại bằng ngôn ngữ cá nhân và chịu trách nhiệm 100% về tính chính xác.</p>
+            </div>
+            <div class="plagiarism-card">
+              <h5>🟠 Quyền sở hữu trí tuệ &amp; Trích dẫn</h5>
+              <p>Dữ liệu do AI sinh ra được tổng hợp từ nguồn internet công cộng. Việc sử dụng chúng mà không ghi nhận nguồn gốc hoặc ghi chú sử dụng AI có thể coi là hành vi đạo văn hoặc vi phạm quyền tác giả.</p>
+            </div>
+            <div class="plagiarism-card">
+              <h5>🟢 Thực nghiệm chuẩn bị bài thuyết trình "AI trong y tế"</h5>
+              <p>Sử dụng ChatGPT lập dàn ý, tóm tắt lợi ích của AI trong chẩn đoán y khoa. Tôi trực tiếp kiểm chứng lại thông tin, viết lời mở đầu và viết lại nội dung thuyết trình đảm bảo tính liêm chính.</p>
+            </div>
+          </div>
+
+          <a class="action-btn" href="docs/w6.docx" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Tải Báo cáo Bài 6 (.docx)
+          </a>
+        </article>
+
+        <!-- BÀI 7 -->
+        <article class="task-card">
+          <div class="task-head">
+            <span>07</span>
+            <div>
+              <h2>Thực hành Bài 7: Nghiên cứu Tài liệu Khoa học bằng Công cụ AI</h2>
+              <p>Ứng dụng công cụ Elicit/Consensus trích xuất chuyên sâu tài liệu về chủ đề: Ảnh hưởng của vi nhựa đối với hệ sinh thái biển.</p>
+            </div>
+          </div>
+
+          <div class="research-intro">
+            <h4>Giới thiệu đề tài &amp; Câu hỏi nghiên cứu</h4>
+            <p><strong>Chủ đề nghiên cứu:</strong> Ảnh hưởng của vi nhựa (Microplastics) đến khả năng quang hợp và sinh trưởng của vi tảo biển trong môi trường hệ sinh thái biển chịu tác động biến đổi khí hậu.</p>
+            <div class="query-block">
+              <strong>Câu hỏi nghiên cứu:</strong><br>
+              <code>Sự hiện diện của hạt vi nhựa polystyrene (PS-MPs) với kích thước và nồng độ khác nhau ảnh hưởng tiêu cực như thế nào đến hiệu suất quang hợp, tốc độ tăng trưởng tế bào và sự tích lũy chất độc oxy hóa (ROS) của các loài vi tảo biển phổ biến?</code>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <caption><span class="caption-badge">Bản tổng hợp</span> Trích xuất dữ liệu khoa học từ 6 bài báo quốc tế thông qua công cụ hỗ trợ AI</caption>
+              <thead>
+                <tr>
+                  <th>Tên bài báo &amp; Tác giả</th>
+                  <th>Đối tượng nghiên cứu</th>
+                  <th>Phương pháp luận</th>
+                  <th>Kết quả Quang hợp &amp; Sinh trưởng</th>
+                  <th>Cơ chế gây độc &amp; Hạn chế</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Wang et al., 2021</strong></td>
+                  <td>Vi tảo Chlorella pyrenoidosa; 3 nồng độ hạt (10, 50, 100 mg/L)</td>
+                  <td>Thực nghiệm 96h, đo huỳnh quang diệp lục và mật độ tế bào</td>
+                  <td>Giảm 35% hiệu suất quang hợp ở nồng độ cao nhất; sinh trưởng giảm mạnh sau 48h</td>
+                  <td>Hạt vi nhựa bao bọc xung quanh tế bào gây cản sáng. Hạn chế: Chưa xét yếu tố dòng chảy.</td>
+                </tr>
+                <tr>
+                  <td><strong>Zhang &amp; Chen, 2022</strong></td>
+                  <td>Tảo silic Phaeodactylum tricornutum; hạt 1 µm và 5 µm</td>
+                  <td>Nuôi cấy stress sinh thái, đo hàm lượng Chlorophyll-a bằng quang phổ</td>
+                  <td>Hạt kích thước nhỏ (1 µm) ức chế hàm lượng diệp lục gấp 2.1 lần so với hạt lớn (5 µm)</td>
+                  <td>Hạt nhỏ dễ xâm nhập phá hủy cấu trúc màng tế bào. Hạn chế: Chỉ thử với hạt nhựa nguyên sinh.</td>
+                </tr>
+                <tr>
+                  <td><strong>Martinez et al., 2023</strong></td>
+                  <td>Vi tảo Isochrysis galbana; kết hợp nhiệt độ (24°C và 28°C)</td>
+                  <td>Thiết kế ma trận đa yếu tố, theo dõi trong 7 ngày</td>
+                  <td>Stress nhiệt tăng độ nhạy cảm với vi nhựa, tỷ lệ suy giảm sinh trưởng tăng từ 15% lên 42%</td>
+                  <td>Nhiệt độ cao tăng tính thấm màng, thúc đẩy nhựa bám dính. Hạn chế: Thời gian thực nghiệm ngắn.</td>
+                </tr>
+                <tr>
+                  <td><strong>Liu et al., 2023</strong></td>
+                  <td>Vi tảo xanh Dunaliella salina; hạt nano-polystyrene (100 nm)</td>
+                  <td>Đo chỉ số stress oxy hóa qua hoạt tính enzyme SOD và hàm lượng ROS</td>
+                  <td>Tích lũy gốc tự do (ROS) tăng 180%, gây tổn thương nghiêm trọng hệ thống quang sinh học II (PSII)</td>
+                  <td>Gây độc tế bào do mất cân bằng oxy hóa nội bào. Hạn chế: Nồng độ hạt cao hơn thực tế môi trường.</td>
+                </tr>
+                <tr>
+                  <td><strong>Shao et al., 2024</strong></td>
+                  <td>Tảo Khuê Skeletonema costatum; phơi nhiễm kéo dài 30 ngày</td>
+                  <td>Nuôi cấy liên tục, đo dòng chảy tế bào (Flow cytometry)</td>
+                  <td>Vi tảo thích nghi nhẹ sau 15 ngày, nhưng tổng sinh khối cuối kỳ vẫn giảm 22%</td>
+                  <td>Thay đổi cấu trúc vách tế bào để chống hạt nhựa bám dính. Hạn chế: Chưa đánh giá di truyền.</td>
+                </tr>
+                <tr>
+                  <td><strong>Kim &amp; Lee, 2025</strong></td>
+                  <td>Tảo Tetraselmis chuii; hệ thống vi nhựa + kim loại nặng (Cadmium)</td>
+                  <td>Phân tích tổ hợp độc chất sử dụng mô hình tự động</td>
+                  <td>Vi nhựa đóng vai trò "ngựa Troia" mang Cadmium vào tế bào, giảm 50% khả năng hấp thụ carbon</td>
+                  <td>Tác động cộng hưởng nghiêm trọng giữa ô nhiễm hóa chất và ô nhiễm nhựa. Hạn chế: Cần test tại thực địa.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="section-subtitle">
+            <span class="subtitle-icon">💡</span>
+            <h4>Nhận xét tổng hợp sâu sắc (Critical Synthesis)</h4>
+            <p style="margin-left: 10px; font-size: 0.85rem; color: var(--text-secondary);">
+              <strong>Tính chất phụ thuộc kích thước/nồng độ:</strong> Tác động tiêu cực của vi nhựa tỷ lệ nghịch với kích thước hạt và tỷ lệ thuận với nồng độ phơi nhiễm. Hạt càng nhỏ càng dễ bám dính cản trở pha sáng của quang hợp.<br>
+              <strong>Cơ chế gây độc kép:</strong> Vi nhựa không chỉ gây hại vật lý (bao bọc tế bào) mà còn kích hoạt gốc tự do (ROS) làm suy thoái diệp lục.<br>
+              <strong>Độc tính cộng hưởng:</strong> Biến đổi khí hậu (nhiệt độ tăng) kết hợp ô nhiễm kim loại nặng khuếch đại độc tính của vi nhựa đối với tảo lên gấp nhiều lần, đe dọa trực tiếp chuỗi thức ăn đại dương.<br>
+              <strong>Khoảng trống nghiên cứu:</strong> Phần lớn nghiên cứu thực hiện ngắn hạn với hạt nhựa nguyên sinh trong phòng thí nghiệm. Cần các nghiên cứu dài hạn ngoài thực địa với hạt nhựa đã qua lão hóa tự nhiên.
+            </p>
+          </div>
+
+          <a class="action-btn" href="docs/w7.docx" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Tải Báo cáo Bài 7 (.docx)
+          </a>
+        </article>
+
+      </section>
+
+      <!-- ==================== TAB 3: REFLECTION ==================== -->
+      <section class="section" id="reflection">
+        <div class="reflection-box">
+          <h2>📈 Học tập &amp; Phản tư chuyên sâu ngành Khoa học máy tính</h2>
+          <p class="reflection-lead">Môn học Nhập môn Công nghệ số và Ứng dụng Trí tuệ Nhân tạo (VNU1001) tại UET đã giúp em định hình tư duy và phương pháp luận áp dụng công nghệ số vào giải quyết các bài toán kỹ thuật phức tạp.</p>
+          
+          <div class="reflection-grid">
+            <div class="reflect-card">
+              <h4>💻 Ứng dụng thuật toán xử lý dữ liệu thực tế</h4>
+              <p>Môn học giúp em tiếp cận cách thức nghiên cứu khoa học nghiêm túc. Việc tìm hiểu về cơ chế Audio Fingerprinting của Shazam đã khơi gợi niềm đam mê về lĩnh vực xử lý tín hiệu số và toán học ứng dụng trong âm thanh. Nó chỉ ra rằng khoa học máy tính là cầu nối mang lại giải pháp công nghệ thay đổi hành vi người dùng.</p>
+            </div>
+            <div class="reflect-card">
+              <h4>⚙️ Kiến trúc hệ thống lập trình hướng đối tượng</h4>
+              <p>Việc thực hành tối ưu hóa bài viết blog về 4 tính chất OOP giúp em củng cố sâu sắc nền tảng Java. Việc tự tay thiết kế và lập trình các lớp đối tượng xử lý thanh toán cho mô hình đấu giá JBay giúp em hiểu rõ ranh giới giữa lý thuyết hàn lâm khô khan và mã nguồn thực tế dễ bảo trì, dễ mở rộng.</p>
+            </div>
+            <div class="reflect-card">
+              <h4>👥 Quản lý tác vụ số và làm việc nhóm không đồng bộ</h4>
+              <p>Thông qua đồ án nhóm Video Marketing, việc ứng dụng Asana gán nhãn tags, quy chuẩn đặt tên tệp tin trên Drive và Microsoft Teams giúp nhóm cộng tác trơn tru. Đây là mô hình vận hành nhóm phát triển phần mềm Agile/Scrum thực tế mà bất kỳ kỹ sư phần mềm nào cũng cần thuần thục.</p>
+            </div>
+            <div class="reflect-card">
+              <h4>🛡️ Đạo đức lập trình viên và liêm chính học thuật số</h4>
+              <p>Em nhận thức rõ ranh giới giữa việc dùng AI để tăng hiệu suất học tập và sự phụ thuộc hoàn toàn vào công cụ. Là một sinh viên khoa học máy tính, em cam kết luôn minh bạch trong việc sử dụng AI, tuân thủ các nguyên tắc liêm chính số và bảo vệ quyền sở hữu trí tuệ của cộng đồng lập trình viên.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 4: SKILLS ==================== -->
+      <section class="section" id="skills">
+        
+        <!-- BẢNG PROMPT ENGINEERING -->
+        <div class="task-card">
+          <div class="task-head">
+            <span>💡</span>
+            <div>
+              <h2>Kỹ năng cốt lõi: Phân tích Prompt Engineering</h2>
+              <p>Bảng đối chiếu hiệu quả thực nghiệm của 3 cấp độ prompt đối với các tác vụ học tập Khoa học máy tính của Lê Viết Công.</p>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Tác vụ học tập</th>
+                  <th>Cấp độ</th>
+                  <th>Ví dụ câu lệnh cụ thể</th>
+                  <th>Độ chính xác</th>
+                  <th>Mức đầy đủ</th>
+                  <th>Sự rõ ràng</th>
+                  <th>Khả năng áp dụng</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Tác vụ 1 -->
+                <tr>
+                  <td rowspan="3"><strong>Tác vụ 1: Giải thích khái niệm khó (Điện toán lượng tử)</strong></td>
+                  <td>Cơ bản</td>
+                  <td><code>"Hãy giải thích toán lượng điện tử là gì?"</code></td>
+                  <td>3/5</td>
+                  <td>2.5/5</td>
+                  <td>3/5</td>
+                  <td>3/5</td>
+                </tr>
+                <tr>
+                  <td>Cải tiến</td>
+                  <td><code>"Hãy giải thích khái niệm điện toán lượng tử. Vui lòng chia câu trả lời thành 3 phần: Định nghĩa cơ bản, Sự khác biệt chính so với máy tính thông thường, và 2 ứng dụng thực tế trong tương lai."</code></td>
+                  <td>4/5</td>
+                  <td>4/5</td>
+                  <td>4/5</td>
+                  <td>4/5</td>
+                </tr>
+                <tr>
+                  <td>Nâng cao</td>
+                  <td><code>"Hãy đóng vai một giáo viên Vật lý cấp 3 với phong cách hài hước và dễ hiểu. Giải thích 'điện toán lượng tử' cho một học sinh lớp 8. Dùng ẩn dụ lật đồng xu, tránh thuật ngữ hàn lâm..."</code></td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                </tr>
+                
+                <!-- Tác vụ 2 -->
+                <tr>
+                  <td rowspan="3"><strong>Tác vụ 2: Tóm tắt bài đọc/tài liệu học thuật dài</strong></td>
+                  <td>Cơ bản</td>
+                  <td><code>"Tóm tắt đoạn văn bản sau: [văn bản]"</code></td>
+                  <td>3.5/5</td>
+                  <td>3/5</td>
+                  <td>3/5</td>
+                  <td>3/5</td>
+                </tr>
+                <tr>
+                  <td>Cải tiến</td>
+                  <td><code>"Hãy đọc đoạn văn bản sau và tóm tắt nó thành 5 gạch đầu dòng ngắn gọn, chỉ tập trung vào các phát hiện chính và kết luận của tác giả."</code></td>
+                  <td>4/5</td>
+                  <td>4/5</td>
+                  <td>4.5/5</td>
+                  <td>4/5</td>
+                </tr>
+                <tr>
+                  <td>Nâng cao</td>
+                  <td><code>"Bạn là một trợ lý nghiên cứu xuất sắc. Hãy tóm tắt văn bản nghiên cứu được cung cấp dưới đây theo đúng định dạng: - Thông điệp cốt lõi (1 câu duy nhất), - 3 Luận điểm lớn nhất, - Điểm hạn chế."</code></td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                </tr>
+
+                <!-- Tác vụ 3 -->
+                <tr>
+                  <td rowspan="3"><strong>Tác vụ 3: Tạo bộ câu hỏi ôn tập (Môn Lịch sử)</strong></td>
+                  <td>Cơ bản</td>
+                  <td><code>"Tạo cho tôi một vài câu hỏi về Chiến tranh Thế giới thứ 2."</code></td>
+                  <td>3/5</td>
+                  <td>2/5</td>
+                  <td>3/5</td>
+                  <td>2.5/5</td>
+                </tr>
+                <tr>
+                  <td>Cải tiến</td>
+                  <td><code>"Hãy tạo 5 câu hỏi trắc nghiệm (có 4 đáp án A, B, C, D) về nguyên nhân dẫn đến Chiến tranh Thế giới thứ 2. Cung cấp đáp án đúng ở cuối."</code></td>
+                  <td>4/5</td>
+                  <td>4/5</td>
+                  <td>4/5</td>
+                  <td>4/5</td>
+                </tr>
+                <tr>
+                  <td>Nâng cao</td>
+                  <td><code>"Bạn là một chuyên gia ra đề thi Lịch sử. Tạo 3 câu trắc nghiệm Vận dụng Cao kích thích tư duy phản biện. Sử dụng Chain-of-thought: phân tích lỗi sai phổ biến trước khi ra câu hỏi, viết giải thích."</code></td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- BẢNG ĐÁNH GIÁ NGUỒN BÀI 2 -->
+        <div class="task-card">
+          <div class="task-head">
+            <span>💡</span>
+            <div>
+              <h2>Đánh giá Nguồn Thông tin Học thuật (Bài tập 2)</h2>
+              <p>Chi tiết bảng phân tích độ tin cậy khoa học của 7 tài liệu nghiên cứu về thuật toán nhận diện bài hát Audio Fingerprinting.</p>
+            </div>
+          </div>
+          
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>STT</th>
+                  <th>Nguồn tài liệu / Tác giả</th>
+                  <th>Loại nguồn</th>
+                  <th>Nơi xuất bản / Tạp chí</th>
+                  <th>Phương pháp luận</th>
+                  <th>Cập nhật / Trích dẫn</th>
+                  <th>Độ tin cậy</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td><strong>Avery Wang (2003)</strong></td>
+                  <td>Bài báo khoa học</td>
+                  <td>Hội nghị ISMIR 2003</td>
+                  <td>Đề xuất tạo mã băm (hash) từ biểu đồ phổ âm thanh (Spectrogram)</td>
+                  <td>Cũ (>3000 trích dẫn)</td>
+                  <td><span class="rating-badge rating-vhigh">Rất cao (5/5)</span></td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td><strong>P. Cano et al. (2005)</strong></td>
+                  <td>Tạp chí khoa học</td>
+                  <td>Journal of VLSI Signal Processing</td>
+                  <td>So sánh các hệ thống fingerprinting dựa trên độ bền với nhiễu âm</td>
+                  <td>Cũ (>1500 trích dẫn)</td>
+                  <td><span class="rating-badge rating-high">Khá cao (4.5/5)</span></td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td><strong>J. Haitsma &amp; T. Kalker (2002)</strong></td>
+                  <td>Bài báo khoa học</td>
+                  <td>Hội nghị ISMIR 2002</td>
+                  <td>Động năng dải tần số lân cận của Philips</td>
+                  <td>Cũ (>2000 trích dẫn)</td>
+                  <td><span class="rating-badge rating-high">Khá cao (4.5/5)</span></td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td><strong>Meinard Müller (2015)</strong></td>
+                  <td>Sách chuyên khảo</td>
+                  <td>Springer</td>
+                  <td>Nền tảng toán học và xử lý tín hiệu số đằng sau MIR</td>
+                  <td>Cập nhật 2021</td>
+                  <td><span class="rating-badge rating-vhigh">Rất cao (5/5)</span></td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td><strong>S. Chang et al. (2021)</strong></td>
+                  <td>Bài báo khoa học</td>
+                  <td>IEEE ICASSP 2021</td>
+                  <td>Dùng mạng NAF (Neural Audio Fingerprint) với Contrastive Learning</td>
+                  <td>Mới (Cập nhật cao)</td>
+                  <td><span class="rating-badge rating-high">Khá cao (4.5/5)</span></td>
+                </tr>
+                <tr>
+                  <td>6</td>
+                  <td><strong>Cameron MacLeod (2018)</strong></td>
+                  <td>Blog kỹ thuật</td>
+                  <td>Blog cá nhân (Nguồn mở)</td>
+                  <td>Phân tích mã nguồn và thuật toán của Shazam</td>
+                  <td>Trung bình</td>
+                  <td><span class="rating-badge rating-med">Trung bình (3.5/5)</span></td>
+                </tr>
+                <tr>
+                  <td>7</td>
+                  <td><strong>Will Drevo (2013-nay)</strong></td>
+                  <td>Mã nguồn mở</td>
+                  <td>GitHub repository (Dejavu)</td>
+                  <td>Minh chứng thực nghiệm hệ thống nhận dạng âm thanh Python</td>
+                  <td>Cập nhật liên tục (>5k Stars)</td>
+                  <td><span class="rating-badge rating-med">Trung bình (3.5/5)</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ==================== TAB 5: CONCLUSION ==================== -->
+      <section class="section" id="conclusion">
+        <div class="conclusion-card">
+          <h2>✨ Lời Kết &amp; Sự Tri Ân</h2>
+          <div class="conclusion-text">
+            <p>Hành trình 10 tuần học tập học phần Nhập môn Công nghệ số và AI tuy ngắn ngủi nhưng đã trang bị cho em những tư duy và kỹ năng công nghệ vô cùng giá trị. Với xuất phát điểm là sinh viên ngành Khoa học máy tính còn nhiều bỡ ngỡ trước giảng đường đại học, em đã học được cách kết hợp tri thức toán tin hàn lâm với các công cụ công nghệ hiện đại phục vụ đời sống.</p>
+            <p>Thông qua các bài thực hành thực tế, từ việc thiết kế Style Guide cho dự án thiết kế cho đến việc lập trình lớp PaymentMethod áp dụng tính đa hình của OOP Java, em nhận thấy rõ tầm quan trọng của việc tổ chức, làm việc nhóm khoa học và liêm chính học thuật trong kỉ nguyên AI tạo sinh bùng nổ.</p>
+            <p>Em xin gửi lời cảm ơn chân thành và sâu sắc nhất đến các thầy cô giáo giảng dạy học phần Nhập môn Công nghệ số tại Trường Đại học Công nghệ (UET) - ĐHQGHN. Những bài giảng mở, cách đặt câu hỏi phản biện và sự hướng dẫn chu đáo của thầy cô đã truyền lửa đam mê, giúp em vững tin bước đi trên con đường nghiên cứu công nghệ phần mềm tương lai.</p>
+            <p>Học phần đã khép lại, nhưng hành trình rèn luyện năng lực lập trình và tư duy thuật toán của em chỉ mới bắt đầu. Em sẽ luôn tuân thủ bộ nguyên tắc đạo đức sử dụng AI có trách nhiệm để đồng hành cùng công nghệ một cách thông minh, liêm chính và hiệu quả.</p>
+          </div>
+
+          <div class="quote-banner">
+            <p>"Sử dụng công nghệ số thông minh là biết đồng hành cùng AI chứ không phụ thuộc vào AI."</p>
+            <span>Lê Viết Công · Khoa học máy tính · UET-VNU</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
